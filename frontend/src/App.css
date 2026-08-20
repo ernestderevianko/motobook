@@ -1,0 +1,64 @@
+/* Загальні стилі */
+body {
+    background-color: #f8f9fa;
+}
+
+.app-container {
+    min-height: 100vh;
+}
+
+.sidebar-zone {
+    background-color: #ffffff;
+    border-right: 1px solid #dee2e6;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+
+    .sidebar-zone .nav-link {
+        color: #4a4a4a;
+        font-weight: 500;
+        padding: 8px 16px;
+        border-radius: 8px;
+        transition: all 0.2s;
+    }
+
+        .sidebar-zone .nav-link:hover {
+            background-color: #f0f0f0;
+        }
+
+        .sidebar-zone .nav-link.active {
+            background-color: #e9ecef;
+            color: #0d6efd;
+        }
+
+.content-wrapper {
+    padding: 20px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Стилі для форм */
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+    .btn-primary:hover {
+        background-color: #0b5ed7;
+        border-color: #0a58ca;
+    }
+
+.is-invalid {
+    border-color: #dc3545;
+}
+
+.text-danger {
+    font-size: 0.875rem;
+    margin-top: 4px;
+}
